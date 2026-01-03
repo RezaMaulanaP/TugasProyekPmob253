@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "725086748590",
+    "firebase_url": "https://tugasproyek-ef380-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tugasproyek-ef380",
+    "storage_bucket": "tugasproyek-ef380.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725086748590:android:159d1257dcf39a133d123f",
+        "android_client_info": {
+          "package_name": "com.example.tugasproyek244"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0G9Sc1E9LU6rLM_N9nxCpsI8Hutgcakw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
